@@ -23,7 +23,7 @@ E-Mail: info@vam-it.com
 
 ## 2. Hosting dieser Datenschutzseite
 
-Diese Datenschutzerklärung ist auf unserer App-Landingpage (vamiapp.com) veröffentlicht, die über **GitHub Pages** (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) gehostet wird. Beim Aufruf dieser Seite übermittelt dein Browser automatisch technische Zugriffsdaten (IP-Adresse, Browsertyp, Datum/Uhrzeit, aufgerufene URL) an die Server von GitHub. GitHub ist unter dem **EU-U.S. Data Privacy Framework (DPF)** zertifiziert, wodurch ein angemessenes Datenschutzniveau gemäß Art. 45 DSGVO gewährleistet ist. Weitere Informationen: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+Diese Datenschutzerklärung ist auf unserer App-Landingpage (vamiapp.com) veröffentlicht, die über **Cloudflare Pages** (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA) gehostet wird. Beim Aufruf dieser Seite übermittelt dein Browser automatisch technische Zugriffsdaten (IP-Adresse, Browsertyp, Datum/Uhrzeit, aufgerufene URL) an die Server von Cloudflare. Cloudflare ist unter dem **EU-U.S. Data Privacy Framework (DPF)** zertifiziert, wodurch ein angemessenes Datenschutzniveau gemäß Art. 45 DSGVO gewährleistet ist. Weitere Informationen: https://www.cloudflare.com/de-de/privacypolicy/
 
 ---
 

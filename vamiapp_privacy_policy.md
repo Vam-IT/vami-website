@@ -23,7 +23,7 @@ Email: info@vam-it.com
 
 ## 2. Hosting of this Privacy Policy Page
 
-This Privacy Policy is published on our App landing page (vamiapp.com), which is hosted via **GitHub Pages** (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you visit this page, your browser automatically transmits technical access data (IP address, browser type, date/time, requested URL) to GitHub's servers. GitHub is certified under the **EU-U.S. Data Privacy Framework (DPF)**, ensuring an adequate level of data protection pursuant to Art. 45 GDPR. Further information: https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement
+This Privacy Policy is published on our App landing page (vamiapp.com), which is hosted via **Cloudflare Pages** (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). When you visit this page, your browser automatically transmits technical access data (IP address, browser type, date/time, requested URL) to Cloudflare's servers. Cloudflare is certified under the **EU-U.S. Data Privacy Framework (DPF)**, ensuring an adequate level of data protection pursuant to Art. 45 GDPR. Further information: https://www.cloudflare.com/privacypolicy/
 
 ---
 

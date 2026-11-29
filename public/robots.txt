@@ -1,9 +1,9 @@
-# robots.txt for vami.app
+# robots.txt for vamiapp.com
 User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://vami.app/sitemap.xml
+Sitemap: https://vamiapp.com/sitemap.xml
 
 # Crawl-delay
 Crawl-delay: 0

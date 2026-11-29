@@ -10,8 +10,8 @@ export const APP_VERSION = '1.0.0';
 
 // URLs
 export const APP_STORE_URL = 'https://apps.apple.com/us/app/vami-push-ups/id6758764261';
-export const WEBSITE_URL = 'https://vami.app';
-export const SUPPORT_EMAIL = 'support@vami.app';
+export const WEBSITE_URL = 'https://vamiapp.com';
+export const SUPPORT_EMAIL = 'info@vam-it.com';
 
 // Social Media (add when available)
 export const SOCIAL_LINKS = {
@@ -71,7 +71,7 @@ export const META = {
   keywords: 'push-up app, fitness tracker, AI workout, form analysis, iPhone fitness app, push up counter, workout tracker, fitness AI',
   author: 'VAMI',
   themeColor: '#0F172A',
-  ogImage: `${WEBSITE_URL}/og-image.png`,
+  ogImage: `${WEBSITE_URL}/assets/icon-1024.png`,
 };
 
 // Animation Durations (ms)

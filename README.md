@@ -126,27 +126,13 @@ Siehe [OPTIMIZATIONS.md](OPTIMIZATIONS.md) für Details.
 
 ## 🚢 Deployment
 
-### GitHub Pages
+### Cloudflare Pages
 
-Die Website ist für GitHub Pages optimiert mit SPA-Routing-Support:
+Cloudflare Pages builds every push to `V2` (`npm run build`, output `dist`) and gives pull requests a preview URL.
+`.github/workflows/build.yml` only checks that the build passes.
 
-**Automatisches Deployment:**
-- Push zum `V2` Branch triggert GitHub Actions
-- Build & Deploy erfolgt automatisch
-- Workflow-Konfiguration: `.github/workflows/static.yml`
-
-**SPA-Routing-Lösung:**
-- `404.html` fängt direkte Navigationen ab (z.B. `/privacy`)
-- Redirect-Script in `index.html` stellt die Route wieder her
-- Funktioniert perfekt mit React Router
-
-**Wichtig:** Bei Custom Domains (wie `vamiapp.com`) die `CNAME` Datei im `public/` Ordner nicht löschen!
-
-```bash
-# Manuelles Deployment (falls nötig)
-npm run build
-# Dann dist/ Ordner zu GitHub Pages deployen
-```
+**SPA-Routing:** `404.html` fängt direkte Navigationen ab (z.B. `/privacy`), das Redirect-Script in `index.html`
+stellt die Route wieder her.
 
 ### Netlify (Empfohlen für Production)
 

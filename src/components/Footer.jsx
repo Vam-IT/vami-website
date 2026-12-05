@@ -20,7 +20,7 @@ const Footer = () => {
           </Link>
           <span className="text-white/10" aria-hidden="true">•</span>
           <a 
-            href="mailto:support@vami.app" 
+            href="mailto:info@vam-it.com" 
             className="hover:text-gray-300 transition-colors"
             aria-label="Contact support via email"
           >

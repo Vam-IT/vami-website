@@ -12,7 +12,7 @@ const Privacy = () => {
         className="glass-effect p-8 rounded-2xl mb-8"
       >
         <h1 className="text-4xl font-bold text-gradient mb-4">Privacy Policy - UNREP - Unlock Apps with Reps</h1>
-        <p className="text-sm text-gray-400 mb-8">Last Updated: August 2026</p>
+        <p className="text-sm text-gray-400 mb-8">Last Updated: November 2026</p>
 
         <div className="space-y-6 text-gray-300">
           <p className="leading-relaxed">
@@ -40,20 +40,20 @@ const Privacy = () => {
             <h2 className="text-2xl font-semibold text-white mb-3">2. Hosting of this Privacy Policy Page</h2>
             <p className="leading-relaxed">
               This Privacy Policy is published on our App landing page (vamiapp.com), which is hosted
-              via <span className="text-vami-primary font-semibold">GitHub Pages</span> (GitHub, Inc.,
-              88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you visit this page,
+              via <span className="text-vami-primary font-semibold">Cloudflare Pages</span> (Cloudflare, Inc.,
+              101 Townsend St., San Francisco, CA 94107, USA). When you visit this page,
               your browser automatically transmits technical access data (IP address, browser type,
-              date/time, requested URL) to GitHub&apos;s servers. GitHub is certified under the
+              date/time, requested URL) to Cloudflare&apos;s servers. Cloudflare is certified under the
               <span className="text-vami-primary font-semibold"> EU-U.S. Data Privacy Framework (DPF)</span>,
               ensuring an adequate level of data protection pursuant to Art. 45 GDPR. Further
               information:{' '}
               <a
-                href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement"
+                href="https://www.cloudflare.com/privacypolicy/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-vami-primary hover:text-orange-400 transition-colors"
               >
-                GitHub Privacy Statement
+                Cloudflare Privacy Policy
               </a>
               .
             </p>
@@ -295,7 +295,7 @@ const Privacy = () => {
         className="glass-effect p-8 rounded-2xl"
       >
         <h1 className="text-4xl font-bold text-gradient mb-4">Datenschutzerklärung - UNREP - Unlock Apps with Reps</h1>
-        <p className="text-sm text-gray-400 mb-8">Stand: August 2026</p>
+        <p className="text-sm text-gray-400 mb-8">Stand: November 2026</p>
 
         <div className="space-y-6 text-gray-300">
           <p className="leading-relaxed">
@@ -324,21 +324,21 @@ const Privacy = () => {
             <h2 className="text-2xl font-semibold text-white mb-3">2. Hosting dieser Datenschutzseite</h2>
             <p className="leading-relaxed">
               Diese Datenschutzerklärung ist auf unserer App-Landingpage (vamiapp.com) veröffentlicht,
-              die über <span className="text-vami-primary font-semibold">GitHub Pages</span> (GitHub,
-              Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA) gehostet wird. Beim
+              die über <span className="text-vami-primary font-semibold">Cloudflare Pages</span> (Cloudflare,
+              Inc., 101 Townsend St., San Francisco, CA 94107, USA) gehostet wird. Beim
               Aufruf dieser Seite übermittelt dein Browser automatisch technische Zugriffsdaten
-              (IP-Adresse, Browsertyp, Datum/Uhrzeit, aufgerufene URL) an die Server von GitHub.
-              GitHub ist unter dem
+              (IP-Adresse, Browsertyp, Datum/Uhrzeit, aufgerufene URL) an die Server von Cloudflare.
+              Cloudflare ist unter dem
               <span className="text-vami-primary font-semibold"> EU-U.S. Data Privacy Framework (DPF)</span>
               zertifiziert, wodurch ein angemessenes Datenschutzniveau gemäß Art. 45 DSGVO gewährleistet
               ist. Weitere Informationen:{' '}
               <a
-                href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement"
+                href="https://www.cloudflare.com/de-de/privacypolicy/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-vami-primary hover:text-orange-400 transition-colors"
               >
-                GitHub Privacy Statement
+                Datenschutzerklärung von Cloudflare
               </a>
               .
             </p>

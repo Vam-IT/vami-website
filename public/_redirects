@@ -1,0 +1,7 @@
+# Serve the app routes with status 200; Cloudflare Pages would otherwise answer them with 404.html.
+/privacy   /  200
+/privacy/  /  200
+/terms     /  200
+/terms/    /  200
+/imprint   /  200
+/imprint/  /  200
